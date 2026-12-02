@@ -1,0 +1,1 @@
+import ScratchCard from 'scratchcard-js';

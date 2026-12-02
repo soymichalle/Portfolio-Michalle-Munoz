@@ -284,8 +284,12 @@ main .navbar-toggle {
     margin-bottom: 1rem;
 }
 
-/* Tarjetas */
+/* TARJETAS */
 
+/* DE RASPA Y GANA */
+
+
+/* DE PROYECTOS */
 .proyecto-card {
     position: relative;
 
@@ -548,4 +552,10 @@ main .navbar-toggle {
     margin: 0;
     font-size: 1rem;
     line-height: 1;
+}
+
+/* BANDERAS */
+.iconos-banderas {
+    width: max(3rem);
+    height: max(3rem);
 }

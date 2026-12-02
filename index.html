@@ -43,28 +43,28 @@
                     <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="index.html">
+                            <a class="nav-link navbar-toggle" href="index.html" data-i18n="inicio">
                                 <span class="material-symbols-outlined">home</span>
                                 Inicio
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#proyectos">
+                            <a class="nav-link navbar-toggle" href="#proyectos" data-i18n="proyectos">
                                 <span class="material-symbols-outlined">rocket_launch</span>
                                 Proyectos
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#sobremi">
+                            <a class="nav-link navbar-toggle" href="#sobremi" data-i18n="sobreMi">
                                 <span class="material-symbols-outlined">account_circle</span>
                                 Sobre mí
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#contacto">
+                            <a class="nav-link navbar-toggle" href="#contacto" data-i18n="contacto">
                                 <span class="material-symbols-outlined">call</span>
                                 Contacto
                             </a>
@@ -79,12 +79,12 @@
 
         <!-- INICIO -->
         <section id="inicio" class="mb-5 p-1">
-            <div class="cristal">
+            <div class="cristal tarjeta">
                 <div class="row g-3">
                     <div class="col-12 col-md-8">
                         <div class="row">
                             <div class="col-12 col-md-3">
-                                <span class="texto-oscurito">Portafolio - 2026</span>
+                                <span class="texto-oscurito" data-i18n="portafolio">Portafolio - 2026</span>
                             </div>
 
                             <div class="col-12 col-md-9">
@@ -93,8 +93,8 @@
                         </div>
                         <h1 class="texto-oscurito">Michalle Daniela</h1>
                         <h1 class="texto-rosita">Muñoz Ortegón</h1>
-                        <span class="col-12">Ingeniera de sistemas</span>
-                        <a class="nav-link navbar-toggle" href="#proyectos">
+                        <span class="col-12" data-i18n="profesion">Ingeniera de sistemas</span>
+                        <a class="nav-link navbar-toggle" href="#proyectos" data-i18n="proyectos">
                             <span class="material-symbols-outlined">rocket_launch</span>
                             Proyectos
                         </a>
@@ -155,7 +155,7 @@
                                 </div>
 
                                 <a class="nav-link navbar-toggle" id="proyecto-link" href="#" target="_blank"
-                                    rel="noopener noreferrer">
+                                    rel="noopener noreferrer" data-i18n="explorar">
                                     <span>EXPLORAR PROYECTO</span>
                                 </a>
 
@@ -231,7 +231,7 @@
 
                 <div class="row">
                     <div class="col-12 col-md-3">
-                        <span class="texto-uvita">SOBRE MI</span>
+                        <span class="texto-uvita text-uppercase" data-i18n="sobreMi">SOBRE MI</span>
                     </div>
 
                     <div class="col-12 col-md-8">
@@ -252,8 +252,8 @@
 
                     <div class="col-12 col-md-8">
                         <h1 class="texto-uvita">MICHALLE DANIELA<br>MUÑOZ ORTEGÓN</h1>
-                        <span class="texto-uvita fst-italic col-12">Ingeniera de sistemas</span>
-                        <p class="texto-uvita py-2 justify">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                        <span class="texto-uvita fst-italic col-12" data-i18n="profesion">Ingeniera de sistemas</span>
+                        <p class="texto-uvita py-2 justify" data-i18n="descripcionProyecto">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
                             Recusandae, ut! Dignissimos facere quos, delectus eos inventore corporis ipsa odio, libero
                             doloribus, neque culpa modi corrupti esse ducimus saepe impedit fuga.</p>
                     </div>
@@ -268,7 +268,7 @@
 
                 <div class="row">
                     <div class="col-12 col-md-3">
-                        <span class="texto-oscurito">SOBRE MI - HABILIDADES</span>
+                        <span class="texto-oscurito" data-i18n="sobreMiHab">SOBRE MI - HABILIDADES</span>
                     </div>
 
                     <div class="col-12 col-md-8">
@@ -290,7 +290,7 @@
 
                 <div class="row">
                     <div class="col-12 col-md-3">
-                        <span class="texto-oscurito">CONTÁCTAME</span>
+                        <span class="texto-oscurito" data-i18n="contactame">CONTÁCTAME</span>
                     </div>
 
                     <div class="col-12 col-md-8">
@@ -309,11 +309,11 @@
                         <div class="cristal">
                             <div class="row  align-items-baseline">
 
-                                <div class="col-12 col-md-6">
+                                <div class="col-12 col-md-5">
                                     <h2 class="texto-oscurito titulo-formulario">Formulario</h2>
                                 </div>
 
-                                <div class="col-12 col-md-6">
+                                <div class="col-12 col-md-7">
                                     <p class="texto-oscurito subtitulo-formulario">de contacto</p>
                                 </div>
 
@@ -455,11 +455,83 @@
                 </div>
             </div>
         </section>
+
+        <!-- MODAL SELECCIÓN DE IDIOMA -->
+        <div class="modal fade" id="modalIdioma" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content text-center p-4">
+
+                    <h2>¡Bienvenido!</h2>
+                    <p>Select your preferred language</p>
+
+                    <div class="row g-3">
+
+                        <div class="col-6">
+                            <button class="btn w-100" data-idioma="es">
+                                <img class="iconos-banderas" src="./src/flags/colombia.png" alt="Bandera Colombia">
+                                <br>
+                                Español
+                            </button>
+                        </div>
+                        
+                        <div class="col-6">
+                            <button class="btn w-100" data-idioma="en">
+                                <img class="iconos-banderas" src="./src/flags/UK.png" alt="Bandera Colombia">
+                                <br>
+                                English
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
+
+    <footer class="footer col-12">
+        <div class="row">
+            <!-- LOGO -->
+            <div class="col-12 col-md-2">
+                <div class="row">
+                    <div class="col-12 col-md-6">
+                        <a class="navbar-brand" href="#inicio">
+                            <img src="src/logo-michalle.png" alt="Logo Michalle" class="logo-michalle">
+                        </a>
+                    </div>
+                    
+                    <div class="col-12 col-md-6">
+                        <span class="texto-uvita">2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-5">
+                <hr>
+            </div>
+
+            <div class="col-12 col-md-2">
+                <button type="button" class="nav-link navbar-toggle">
+                    <i></i>
+                    <span>Volver arriba</span>
+                </button>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <div class="dropdown">
+                    <button type="button" class="dropdown-item" id="btnCambiarIdioma">Cambiar idioma</button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <li>Español</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/idiomas.js"></script>
+    <script type="module" src="js/app.js"></script>
 
 </body>
 
