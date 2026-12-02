@@ -287,7 +287,28 @@ main .navbar-toggle {
 /* TARJETAS */
 
 /* DE RASPA Y GANA */
+.raspar-contenido-wp {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    isolation: isolate;
+}
 
+.raspar-contenido {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 1.8rem;
+}
+
+.raspar-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    cursor: crosshair;
+}
 
 /* DE PROYECTOS */
 .proyecto-card {
@@ -420,39 +441,6 @@ main .navbar-toggle {
     transform: scale(1.05);
     background-color: var(--blanco);
     color: var(--rojo-suave);
-}
-
-/* BOTÓN FLOTANTE WHATSAPP */
-
-.whatsapp-float {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    z-index: 9999;
-
-    width: 60px;
-    height: 60px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background-color: #25D366;
-    color: white;
-
-    font-size: 2rem;
-    text-decoration: none;
-
-    border-radius: 50%;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-
-    transition: var(--mayse-transicion);
-}
-
-.whatsapp-float:hover {
-    background-color: #1ebe5d;
-    color: white;
-    transform: scale(1.1);
 }
 
 #sobremi {
