@@ -1,5 +1,5 @@
 
-import { Proyecto } from "../models/Proyecto.js";
+import { Proyecto } from "../models/proyecto.js";
 
 export const proyectos = [
 

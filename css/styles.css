@@ -444,11 +444,7 @@ main .navbar-toggle {
 }
 
 #sobremi {
-    background-color: var(--negro);
-}
-
-#habilidades {
-    background-color: var(--blanco);
+    background-color: var(--uva-suave);
 }
 
 /* CAMPOS DEL FORMULARIO */
@@ -546,4 +542,252 @@ main .navbar-toggle {
 .iconos-banderas {
     width: max(3rem);
     height: max(3rem);
+}
+
+/* =========================================================
+   CARRUSEÑ DE HERRAMIENTAS
+   ========================================================= */
+   
+   /* CONTENEDOR */
+   .herramientas-section {
+    width: 100%;
+    text-align: center;
+}
+
+/* TARJETA */
+.herramienta-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    min-height: 230px;
+    padding: 30px 65px;
+    border-radius: 5rem !important;
+    background-color: var(--gris);
+}
+
+/* ICONO */
+.herramienta-icon {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 25px;
+    padding: 25px;
+}
+
+.herramienta-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* INFORMACIÓN */
+.herramienta-info {
+    text-align: left;
+    max-width: 350px;
+}
+
+.herramienta-info h3 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.herramienta-info p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* NIVELES */
+.nivel {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.nivel.principiante {
+    background: rgba(255, 193, 7, 0.2);
+    color: #9a7000;
+}
+
+.nivel.intermedio {
+    background: rgba(13, 110, 253, 0.15);
+    color: #0d6efd;
+}
+
+.nivel.avanzado {
+    background: rgba(25, 135, 84, 0.15);
+    color: #198754;
+}
+
+#carouselHerramientas .carousel-control-prev-icon,
+#carouselHerramientas .carousel-control-next-icon {
+    filter: invert(1);
+}
+
+/* =========================================================
+   FONDO DE SOBRE MI - ANIMADO
+   ========================================================= */
+
+@property --bga-14-p1x {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 16%;
+}
+
+@property --bga-14-p1y {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 22%;
+}
+
+@property --bga-14-p2x {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 82%;
+}
+
+@property --bga-14-p2y {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 18%;
+}
+
+@property --bga-14-p3x {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 50%;
+}
+
+@property --bga-14-p3y {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 78%;
+}
+
+@property --bga-14-p4x {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 88%;
+}
+
+@property --bga-14-p4y {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 72%;
+}
+
+@property --bga-14-p5x {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 30%;
+}
+
+@property --bga-14-p5y {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 52%;
+}
+
+.bga-14 {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    position: relative;
+    isolation: isolate;
+
+    background: var(--blanco);
+    color: var(--negro);
+}
+
+.bga-14__mesh {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    scale: 1.18;
+
+    filter: blur(52px) saturate(1.28);
+
+    background:
+        radial-gradient(
+            42% 52% at var(--bga-14-p1x) var(--bga-14-p1y),
+            var(--rojo-suave),
+            transparent 30%
+        ),
+        radial-gradient(
+            46% 44% at var(--bga-14-p2x) var(--bga-14-p2y),
+            var(--uva-suave),
+            transparent 30%
+        ),
+        radial-gradient(
+            52% 50% at var(--bga-14-p3x) var(--bga-14-p3y),
+            var(--uva-suave),
+            transparent 30%
+        ),
+        radial-gradient(
+            38% 42% at var(--bga-14-p4x) var(--bga-14-p4y),
+            var(--gris),
+            transparent 30%
+        ),
+        radial-gradient(
+            44% 46% at var(--bga-14-p5x) var(--bga-14-p5y),
+            var(--negro),
+            transparent 30%
+        ),
+        var(--blanco);
+
+    animation: bga-14-mesh 60s cubic-bezier(.45, 0, .55, 1)
+        infinite alternate;
+}
+
+@keyframes bga-14-mesh {
+    to {
+        --bga-14-p1x: 34%;
+        --bga-14-p1y: 56%;
+
+        --bga-14-p2x: 62%;
+        --bga-14-p2y: 34%;
+
+        --bga-14-p3x: 28%;
+        --bga-14-p3y: 62%;
+
+        --bga-14-p4x: 66%;
+        --bga-14-p4y: 86%;
+
+        --bga-14-p5x: 56%;
+        --bga-14-p5y: 24%;
+    }
+}
+
+.bga-14__grain {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    pointer-events: none;
+    opacity: .12;
+    mix-blend-mode: overlay;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+
+    background-size: 180px 180px;
+}
+
+.bga-14__stage {
+    position: relative;
+    z-index: 1;
+
+    min-height: 100vh;
+    min-height: 100svh;
 }

@@ -43,30 +43,30 @@
                     <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="index.html" data-i18n="inicio">
+                            <a class="nav-link navbar-toggle" href="index.html">
                                 <span class="material-symbols-outlined">home</span>
-                                Inicio
+                                <span data-i18n="inicio">Inicio</span>
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#proyectos" data-i18n="proyectos">
+                            <a class="nav-link navbar-toggle" href="#proyectos">
                                 <span class="material-symbols-outlined">rocket_launch</span>
-                                Proyectos
+                                <span data-i18n="proyectos">Proyectos</span>
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#sobremi" data-i18n="sobreMi">
+                            <a class="nav-link navbar-toggle" href="#sobremi">
                                 <span class="material-symbols-outlined">account_circle</span>
-                                Sobre mí
+                                <span data-i18n="sobreMi">Sobre mí</span>
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link navbar-toggle" href="#contacto" data-i18n="contacto">
+                            <a class="nav-link navbar-toggle" href="#contacto">
                                 <span class="material-symbols-outlined">call</span>
-                                Contacto
+                                <span data-i18n="contacto">Contacto</span>
                             </a>
                         </li>
                     </ul>
@@ -95,9 +95,9 @@
                             <h1 class="texto-oscurito">Michalle Daniela</h1>
                             <h1 class="texto-rosita">Muñoz Ortegón</h1>
                             <span class="col-12" data-i18n="profesion">Ingeniera de sistemas</span>
-                            <a class="nav-link navbar-toggle" href="#proyectos" data-i18n="proyectos">
+                            <a class="nav-link navbar-toggle" href="#proyectos">
                                 <span class="material-symbols-outlined">rocket_launch</span>
-                                Proyectos
+                                <span data-i18n="proyectos">Proyectos</span>
                             </a>
                         </div>
                         <div class="col-12 col-md-4 align-items-center">
@@ -135,7 +135,7 @@
                     </div>
 
 
-                    <div class="row">
+                    <div class="row p-5">
                         <div class="col-12 col-md-6">
                             <!-- Información del proyecto -->
                             <div class="hero-info">
@@ -159,8 +159,9 @@
                                 </div>
 
                                 <a class="nav-link navbar-toggle" id="proyecto-link" href="#" target="_blank"
-                                    rel="noopener noreferrer" data-i18n="explorar">
-                                    <span>EXPLORAR PROYECTO</span>
+                                    rel="noopener noreferrer">
+                                    <span class="material-symbols-outlined">rocket_launch</span>
+                                    <span data-i18n="explorar">EXPLORAR PROYECTO</span>
                                 </a>
 
                             </div>
@@ -231,15 +232,15 @@
         <!-- SOBRE MI -->
         <section id="sobremi" class="mb-5 p-5">
 
-            <div class="mt-5">
+            <div>
 
                 <div class="row">
                     <div class="col-12 col-md-3">
-                        <span class="texto-uvita text-uppercase" data-i18n="sobreMi">SOBRE MI</span>
+                        <span class="texto-negro text-uppercase" data-i18n="sobreMi">SOBRE MI</span>
                     </div>
 
                     <div class="col-12 col-md-8">
-                        <hr class="texto-blanquito">
+                        <hr class="texto-negro">
                     </div>
 
                     <div class="col-12 col-md-1">
@@ -249,15 +250,16 @@
                     </div>
                 </div>
 
-                <div class="row">
+                <div class="row p-5">
                     <div class="col-12 col-md-4 align-items-center">
                         <img src="src/img-2.png" class="rounded-circle " alt="Imagen de perfil de Desarrolladora">
                     </div>
 
                     <div class="col-12 col-md-8">
-                        <h1 class="texto-uvita">MICHALLE DANIELA<br>MUÑOZ ORTEGÓN</h1>
-                        <span class="texto-uvita fst-italic col-12" data-i18n="profesion">Ingeniera de sistemas</span>
-                        <p class="texto-uvita py-2 justify" data-i18n="descripcionProyecto">Lorem, ipsum dolor sit amet
+                        <h1 class="texto-negro">MICHALLE DANIELA<br>MUÑOZ ORTEGÓN</h1>
+                        <span class="texto-rosita fst-italic col-12" data-i18n="profesion">Ingeniera de sistemas</span>
+                        <p class="texto-negro py-2 justify" data-i18n="descripcionSobreMi">
+                            Lorem, ipsum dolor sit amet
                             consectetur adipisicing elit.
                             Recusandae, ut! Dignissimos facere quos, delectus eos inventore corporis ipsa odio, libero
                             doloribus, neque culpa modi corrupti esse ducimus saepe impedit fuga.</p>
@@ -267,10 +269,13 @@
         </section>
 
         <!-- SOBRE MI - HABILIDADES -->
-        <section id="habilidades" class="mb-5 p-1">
+        <section id="habilidades" class="bga-14 px-5">
 
-            <div class="mt-5">
+            <!-- FONDO ANIMADO -->
+            <div class="bga-14__mesh" aria-hidden="true"></div>
+            <div class="bga-14__grain" aria-hidden="true"></div>
 
+            <div class="bga-14__stage">
                 <div class="row">
                     <div class="col-12 col-md-3">
                         <span class="texto-oscurito" data-i18n="sobreMiHab">SOBRE MI - HABILIDADES</span>
@@ -286,7 +291,238 @@
                         </div>
                     </div>
                 </div>
-            </div>
+
+                <div class="p-5">
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <div>
+                                <h1 class="texto-oscurito">Educación</h1>
+                                <span class="texto-oscurito justify">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit.
+                                    Recusandae quasi pariatur fugiat quae fugit officiis deserunt, eius tempora? Tempora
+                                    sunt error maxime, expedita maiores consequatur doloremque ab dolorem vel
+                                    dicta.</span>
+                            </div>
+
+                            <div class="mt-2">
+                                <h3 class="texto-oscurito">Habilidades</h3>
+                                <ul>
+                                    <li>Habilidad</li>
+                                    <li>Habilidad</li>
+                                    <li>Habilidad</li>
+                                    <li>Habilidad</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div>
+                                <div class="row justify-content-center">
+                                    <div class="col-12 col-md-6">
+                                        <a class="nav-link navbar-toggle w-100 justify-content-center"
+                                            href="https://github.com/soymichalle" target="_blank"
+                                            rel="noopener noreferrer">
+                                            <span class="material-symbols-outlined">code</span>
+                                            <span>GIT HUB</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a class="nav-link navbar-toggle w-100 justify-content-center"
+                                            href="https://www.linkedin.com/in/michalled-munoz-tech-solutions"
+                                            target="_blank" rel="noopener noreferrer" rel="noopener noreferrer">
+                                            <span class="material-symbols-outlined">work</span>
+                                            <span>LINKEDIN</span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a class="nav-link navbar-toggle w-100 justify-content-center" target="_blank"
+                                        href="mailto:TU-CORREO@gmail.com" rel="noopener noreferrer">
+                                        <span class="material-symbols-outlined">alternate_email</span>
+                                        <span>MDMUNOZORTEGON@GMAIL.COM</span>
+                                    </a>
+                                </div>
+                            </div>
+
+
+                            <div class="mt-5">
+
+                                <h1 class="texto-oscurito">Herramientas</h1>
+
+                                <div class="herramientas-section cristal p-4 rounded-4">
+
+                                    <div id="carouselHerramientas" class="carousel slide" data-bs-ride="carousel"
+                                        data-bs-interval="4000">
+
+                                        <div class="carousel-inner">
+
+                                            <!-- PYTHON -->
+                                            <div class="carousel-item active">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                                                            alt="Python">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>Python</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Automatización de tareas, scripting, procesamiento de
+                                                            información
+                                                            y desarrollo de aplicaciones.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- PHP -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+                                                            alt="PHP">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>PHP</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Desarrollo y mantenimiento de aplicaciones web, módulos y
+                                                            reportes.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- JAVASCRIPT -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                                                            alt="JavaScript">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>JavaScript</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Desarrollo frontend, manipulación del DOM, consumo de APIs y
+                                                            almacenamiento local.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- HTML -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                                                            alt="HTML5">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>HTML5</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Estructuración semántica de páginas web y construcción de
+                                                            interfaces.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- CSS -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                                                            alt="CSS3">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>CSS3</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Diseño de interfaces, estilos personalizados, Flexbox, Grid y
+                                                            responsive design.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- SQL -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                                                            alt="SQL y PostgreSQL">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>SQL / PostgreSQL</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Consultas SQL, validación de información y gestión de bases
+                                                            de
+                                                            datos relacionales.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- DOCKER -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+                                                            alt="Docker">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>Docker</h3>
+                                                        <span class="nivel principiante">Básico-intermedio</span>
+                                                        <p>Creación y administración de entornos de prueba y ejecución
+                                                            de
+                                                            aplicaciones.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- BOOTSTRAP -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                                                            alt="Bootstrap">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>Bootstrap</h3>
+                                                        <span class="nivel intermedio">Intermedio</span>
+                                                        <p>Construcción de interfaces responsive, componentes y sistemas
+                                                            de
+                                                            diseño.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- JQUERY -->
+                                            <div class="carousel-item">
+                                                <div class="herramienta-card">
+                                                    <div class="herramienta-icon">
+                                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg"
+                                                            alt="jQuery">
+                                                    </div>
+                                                    <div class="herramienta-info">
+                                                        <h3>jQuery</h3>
+                                                        <span class="nivel principiante">Básico-intermedio</span>
+                                                        <p>Manipulación del DOM, eventos e interactividad en
+                                                            aplicaciones
+                                                            web.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                        <!-- CONTROLES -->
+                                        <button class="carousel-control-prev" type="button"
+                                            data-bs-target="#carouselHerramientas" data-bs-slide="prev">
+                                            <span class="carousel-control-prev-icon"></span>
+                                        </button>
+
+                                        <button class="carousel-control-next" type="button"
+                                            data-bs-target="#carouselHerramientas" data-bs-slide="next">
+                                            <span class="carousel-control-next-icon"></span>
+                                        </button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
         </section>
 
         <!-- CONTACTO -->
