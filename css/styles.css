@@ -7,7 +7,8 @@
 :root {
     --gris: #FAF9F6;
     --blanco: #F3F1EC;
-    --uva-suave: #D3C4D1;
+    --uva-suave: #b89bb4;
+    --uva-mas-suave: #D3C4D1;
     --negro: #292D35;
     --rojo-suave: #C65364;
 
@@ -217,8 +218,7 @@ main .navbar-toggle {
 }
 
 /* * SECCIONES */
-#inicio,
-#contacto {
+#inicio {
     width: 96%;
     max-width: 100rem;
     margin: 8rem auto 1rem;
@@ -252,6 +252,10 @@ main .navbar-toggle {
     inset: 0;
     background-color: rgba(41, 45, 53, 0.93);
     z-index: -1;
+}
+
+#contacto {
+    background-color: var(--uva-mas-suave);
 }
 
 .tecnologias {
@@ -444,7 +448,10 @@ main .navbar-toggle {
 }
 
 #sobremi {
-    background-color: var(--uva-suave);
+    background-image: url("../src/img-2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /* CAMPOS DEL FORMULARIO */
@@ -547,9 +554,9 @@ main .navbar-toggle {
 /* =========================================================
    CARRUSEÑ DE HERRAMIENTAS
    ========================================================= */
-   
-   /* CONTENEDOR */
-   .herramientas-section {
+
+/* CONTENEDOR */
+.herramientas-section {
     width: 100%;
     text-align: center;
 }
@@ -571,11 +578,11 @@ main .navbar-toggle {
     width: 150px;
     height: 150px;
     flex-shrink: 0;
-    
+
     display: flex;
     align-items: center;
     justify-content: center;
-    
+
     background: rgba(255, 255, 255, 0.35);
     border-radius: 25px;
     padding: 25px;
@@ -720,35 +727,27 @@ main .navbar-toggle {
     filter: blur(52px) saturate(1.28);
 
     background:
-        radial-gradient(
-            42% 52% at var(--bga-14-p1x) var(--bga-14-p1y),
+        radial-gradient(42% 52% at var(--bga-14-p1x) var(--bga-14-p1y),
             var(--rojo-suave),
-            transparent 30%
-        ),
-        radial-gradient(
-            46% 44% at var(--bga-14-p2x) var(--bga-14-p2y),
+            transparent 30%),
+        radial-gradient(46% 44% at var(--bga-14-p2x) var(--bga-14-p2y),
             var(--uva-suave),
-            transparent 30%
-        ),
-        radial-gradient(
-            52% 50% at var(--bga-14-p3x) var(--bga-14-p3y),
+            transparent 30%),
+        radial-gradient(52% 50% at var(--bga-14-p3x) var(--bga-14-p3y),
             var(--uva-suave),
-            transparent 30%
-        ),
-        radial-gradient(
-            38% 42% at var(--bga-14-p4x) var(--bga-14-p4y),
+            transparent 30%),
+        radial-gradient(52% 50% at var(--bga-14-p3x) var(--bga-14-p3y),
+            var(--uva-mas-suave),
+            transparent 30%),
+        radial-gradient(38% 42% at var(--bga-14-p4x) var(--bga-14-p4y),
             var(--gris),
-            transparent 30%
-        ),
-        radial-gradient(
-            44% 46% at var(--bga-14-p5x) var(--bga-14-p5y),
+            transparent 30%),
+        radial-gradient(44% 46% at var(--bga-14-p5x) var(--bga-14-p5y),
             var(--negro),
-            transparent 30%
-        ),
+            transparent 30%),
         var(--blanco);
 
-    animation: bga-14-mesh 60s cubic-bezier(.45, 0, .55, 1)
-        infinite alternate;
+    animation: bga-14-mesh 60s cubic-bezier(.45, 0, .55, 1) infinite alternate;
 }
 
 @keyframes bga-14-mesh {
@@ -790,4 +789,66 @@ main .navbar-toggle {
 
     min-height: 100vh;
     min-height: 100svh;
+}
+
+/* CONTENEDOR DE REFERENCIAS */
+
+.lista-referencias {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+
+/* TARJETAS */
+
+.tarjeta-referencia {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.8rem, 2vw, 1.5rem);
+
+    width: 100%;
+    min-width: 0;
+    padding: clamp(1rem, 2.5vw, 1.5rem);
+    margin-right: 2rem;
+
+    background-color: var(--blanco);
+    color: var(--negro);
+
+    border-radius: 2rem;
+    box-shadow: 0 0.25rem 0.3rem rgba(0, 0, 0, 0.25);
+}
+
+
+/* TARJETAS ALTERNADAS */
+
+.tarjeta-referencia:nth-child(even) {
+    flex-direction: row-reverse;
+
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+/* INFORMACIÓN */
+
+.info-referencia {
+    flex: 1;
+    min-width: 0;
+}
+
+/* TEXTO ALTERNADO */
+
+.tarjeta-referencia:nth-child(even) .info-referencia {
+    text-align: right;
+}
+
+.rounded-circle-avatar {
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border: 3px solid var(--blanco);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
