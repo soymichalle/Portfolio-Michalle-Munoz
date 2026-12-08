@@ -56,10 +56,10 @@ export const proyectos = [
         "Planificador Web",
         "./src/carrousel/planificador_page.png",
         {
-            es: "Proyecto individual para poner orden al caos: organiza tus actividades, gestiona tareas y planifica tus pendientes en una interfaz intuitiva. Tus datos se guardan en el navegador con LocalStorage, así tu lista siempre está lista cuando vuelves.",
-            en: "Individual project to bring order to chaos: Organize your activities, manage tasks and plan your tasks in an intuitive interface. Your data is stored in the browser with LocalStorage, so your list is always ready when you return."
+            es: "Proyecto individual para poner orden al caos: organiza tus actividades, gestiona tareas y planifica tus pendientes en una interfaz intuitiva.",
+            en: "Individual project to bring order to chaos: Organize your activities, manage tasks and plan your tasks in an intuitive interface."
         },
-        ["HTML", "CSS", "JavaScript", "Bootstrap", "LocalStorage"],
+        ["HTML", "CSS", "JavaScript", "Bootstrap"],
         "https://soymichalle.github.io/Planificador-Tareas/"
     )
 

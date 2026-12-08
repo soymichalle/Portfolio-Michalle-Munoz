@@ -212,7 +212,7 @@ main .navbar-toggle {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
-.rounded-circle:hover {
+.rounded-circle:hover, .tarjeta-referencia:hover {
     transform: scale(1.01);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
 }
@@ -307,6 +307,9 @@ main .navbar-toggle {
 }
 
 .raspar-overlay {
+    cursor: crosshair;
+    user-select: none;
+    -webkit-user-select: none;
     position: absolute;
     inset: 0;
     z-index: 2;
@@ -410,6 +413,23 @@ main .navbar-toggle {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+#carouselHerramientas .carousel-inner,
+#carouselHerramientas .carousel-item {
+    background: transparent !important;
+}
+
+/* TARJETA */
+#carouselHerramientas .herramienta-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    min-height: 230px;
+    padding: 30px 65px;
+    border-radius: 5rem !important;
+    background: transparent !important;
 }
 
 /* BOTONES CENTRADOS */
@@ -820,7 +840,6 @@ main .navbar-toggle {
     box-shadow: 0 0.25rem 0.3rem rgba(0, 0, 0, 0.25);
 }
 
-
 /* TARJETAS ALTERNADAS */
 
 .tarjeta-referencia:nth-child(even) {
@@ -851,4 +870,49 @@ main .navbar-toggle {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+    background-color: var(--negro);
+    flex-direction: column;
+    align-items: center;
+}
+
+#btnVolverArriba {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#btnVolverArriba:hover {
+    transform: translateY(-4px);
+}
+
+/* CONTENEDOR DROPDOWN */
+.dropdown-menu {
+    min-width: 130px !important;
+    width: max-content;
+    padding: 0.4rem;
+    border-radius: 0.8rem;
+}
+
+/* OPCIONES */
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: max-content;
+
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--uva-suave);
+    border-radius: 30px;
+
+    background-color: var(--uva-mas-suave);
+    color: var(--negro);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--blanco) !important;
+    color: var(--rojo-suave) !important;
 }

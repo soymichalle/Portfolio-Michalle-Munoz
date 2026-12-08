@@ -1,5 +1,6 @@
 export class ScratchCard {
     constructor(selector) {
+
         this.container = document.querySelector(selector);
 
         if (!this.container) {
@@ -22,6 +23,7 @@ export class ScratchCard {
     }
 
     inicializar() {
+
         // Canvas en memoria: NO se agrega al DOM, solo sirve como máscara
         this.canvas = document.createElement("canvas");
         this.ctx = this.canvas.getContext("2d", { willReadFrequently: true });
@@ -37,10 +39,23 @@ export class ScratchCard {
         this.dibujarSuperficie();
 
         // Los eventos van en el overlay, porque el canvas no está en el DOM
-        this.overlay.addEventListener("pointerdown", (e) => this.iniciarRaspado(e));
-        this.overlay.addEventListener("pointermove", (e) => this.raspar(e));
-        this.overlay.addEventListener("pointerup", () => this.finalizarRaspado());
-        this.overlay.addEventListener("pointercancel", () => this.finalizarRaspado());
+
+        // Eventos hover
+        this.overlay.addEventListener("pointerenter", (e) => {
+            if (e.pointerType === "mouse") {
+                this.iniciarRaspado(e);
+            }
+        });
+
+        this.overlay.addEventListener("pointermove", (e) => {
+            if (e.pointerType === "mouse") {
+                this.raspar(e);
+            }
+        });
+
+        this.overlay.addEventListener("pointerleave", () => {
+            this.finalizarRaspado();
+        });
 
         window.addEventListener("resize", () => {
             this.redimensionar();
@@ -75,19 +90,24 @@ export class ScratchCard {
     }
 
     actualizarMascara() {
+
         const url = `url(${this.canvas.toDataURL("image/png")})`;
         this.overlay.style.maskImage = url;
         this.overlay.style.webkitMaskImage = url;
+
     }
 
     iniciarRaspado(e) {
+
         this.overlay.setPointerCapture(e.pointerId);
         this.raspando = true;
         this.ultimoPunto = null;
         this.raspar(e);
+
     }
 
     raspar(e) {
+        
         if (!this.raspando) return;
 
         const rect = this.overlay.getBoundingClientRect();
