@@ -125,7 +125,7 @@
         <section id="proyectos" class="pt-5">
 
             <!-- Fondo visual -->
-            <div class="hero-overlay px-5">
+            <div class="hero-overlay proyectos-contenedor">
                 <div class="hero-content">
 
                     <div class="row">
@@ -145,7 +145,7 @@
                     </div>
 
 
-                    <div class="row p-5">
+                    <div class="row proyectos-layout">
                         <div class="col-12 col-md-6">
                             <!-- Información del proyecto -->
                             <div class="hero-info">
@@ -242,34 +242,34 @@
         </section>
 
         <!-- SOBRE MI -->
-        <section id="sobremi" class="mb-5 p-5">
+        <section id="sobremi" class="sobremi-seccion mb-5">
 
             <div>
 
-                <div class="row">
-                    <div class="col-12 col-md-3">
+                <div class="row sobremi-header align-items-center">
+                    <div class="col-7 col-md-3">
                         <span class="texto-blanquito text-uppercase" data-i18n="sobreMi">SOBRE MI</span>
                     </div>
 
-                    <div class="col-12 col-md-8">
+                    <div class="col-3 col-md-8">
                         <hr class="texto-blanquito">
                     </div>
 
-                    <div class="col-12 col-md-1">
+                    <div class="col-2 col-md-1">
                         <div class="navbar-brand">
                             <img src="./src/logo-michalle.png" alt="Logo Michalle">
                         </div>
                     </div>
                 </div>
 
-                <div class="row p-5">
-                    <div class="col-12 col-md-5">
-                    </div>
+                <div class="row sobremi-layout">
+                    <div class="d-none d-md-block col-md-5"></div>
 
-                    <div class="col-12 col-md-7">
+                    <div class="col-12 col-md-7 sobremi-contenido">
                         <h1 class="texto-negro">MICHALLE DANIELA<br>MUÑOZ ORTEGÓN</h1>
-                        <span class="texto-rosita fst-italic col-12" data-i18n="profesion">Ingeniera de sistemas</span>
-                        <p class="texto-negro py-2 justify" data-i18n="descripcionSobreMi">
+                        <span class="texto-rosita fst-italic sobremi-profesion" data-i18n="profesion">Ingeniera de
+                            sistemas</span>
+                        <p class="texto-negro py-5 sobremi-descripcion" data-i18n="descripcionSobreMi">
                             Lorem, ipsum dolor sit amet
                             consectetur adipisicing elit.
                             Recusandae, ut! Dignissimos facere quos, delectus eos inventore corporis ipsa odio, libero
@@ -287,25 +287,25 @@
             <div class="bga-14__grain" aria-hidden="true"></div>
 
             <div class="bga-14__stage">
-                <div class="row">
-                    <div class="col-12 col-md-3">
+                <div class="row habilidades-header align-items-center">
+                    <div class="col-7 col-md-3">
                         <span class="texto-oscurito" data-i18n="sobreMiHab">SOBRE MI - HABILIDADES</span>
                     </div>
 
-                    <div class="col-12 col-md-8">
+                    <div class="col-3 col-md-8">
                         <hr class="texto-oscurito">
                     </div>
 
-                    <div class="col-12 col-md-1">
+                    <div class="col-2 col-md-1">
                         <div class="navbar-brand">
                             <img src="./src/logo-michalle.png" alt="Logo Michalle">
                         </div>
                     </div>
                 </div>
 
-                <div class="p-5">
-                    <div class="row">
-                        <div class="col-12 col-md-6">
+                <div class="habilidades-contenedor">
+                    <div class="row habilidades-layout">
+                        <div class="col-12 col-md-6 habilidades-columna">
                             <div>
                                 <h1 class="texto-oscurito" data-i18n="educacion">Educación</h1>
                                 <span class="texto-oscurito justify" data-i18n="descripcionEducacion">Lorem ipsum dolor
@@ -330,10 +330,10 @@
                                 </ul>
                             </div>
                         </div>
-                        <div class="col-12 col-md-6">
+                        <div class="col-12 col-md-6 habilidades-columna">
                             <div>
                                 <div class="row justify-content-center">
-                                    <div class="col-12 col-md-6">
+                                    <div class="col-12 col-sm-6">
                                         <a class="nav-link navbar-toggle w-100 justify-content-center"
                                             href="https://github.com/soymichalle" target="_blank"
                                             rel="noopener noreferrer">
@@ -341,7 +341,7 @@
                                             <span>GIT HUB</span>
                                         </a>
                                     </div>
-                                    <div class="col-12 col-md-6">
+                                    <div class="col-12 col-sm-6">
                                         <a class="nav-link navbar-toggle w-100 justify-content-center"
                                             href="https://www.linkedin.com/in/michalled-munoz-tech-solutions"
                                             target="_blank" rel="noopener noreferrer" rel="noopener noreferrer">
@@ -401,7 +401,7 @@
                                                         <h3>PHP</h3>
                                                         <span class="nivel intermedio"
                                                             data-i18n="nivelIntermedio">Intermedio</span>
-                                                        <p data-i18n="phoDesc">Desarrollo y mantenimiento de
+                                                        <p data-i18n="phpDesc">Desarrollo y mantenimiento de
                                                             aplicaciones web, módulos y
                                                             reportes.</p>
                                                     </div>
@@ -611,11 +611,13 @@
 
                                         <div class="col-12 col-md-6">
                                             <div class="mb-3">
-                                                <label for="inputNombreCompleto" class="form-label" data-i18n="nombrePlaceholder">
+                                                <label for="inputNombreCompleto" class="form-label"
+                                                    data-i18n="nombrePlaceholder">
                                                     ¿Cómo te llamas?
                                                 </label>
 
-                                                <input type="text" class="form-control" id="inputNombreCompleto" data-i18n-placeholder="nombrePlaceholder"
+                                                <input type="text" class="form-control" id="inputNombreCompleto"
+                                                    data-i18n-placeholder="nombrePlaceholder"
                                                     placeholder="Tu nombre completo" autocomplete="name" required>
                                             </div>
                                         </div>
@@ -628,7 +630,8 @@
                                                 </label>
 
                                                 <input type="text" class="form-control" id="inputEmpresa"
-                                                    placeholder="¿Desde dónde me escribes?" autocomplete="organization" data-i18n-placeholder="empresaPlaceholder">
+                                                    placeholder="¿Desde dónde me escribes?" autocomplete="organization"
+                                                    data-i18n-placeholder="empresaPlaceholder">
                                             </div>
                                         </div>
 
@@ -700,7 +703,8 @@
                                             Cuéntame, ¿qué tienes en mente?
                                         </label>
 
-                                        <textarea class="form-control" id="inputMensaje" rows="4" data-i18n-placeholder="mensajePlaceholder"
+                                        <textarea class="form-control" id="inputMensaje" rows="4"
+                                            data-i18n-placeholder="mensajePlaceholder"
                                             placeholder="¿Tienes una idea, un proyecto, una propuesta o simplemente quieres conversar? Te leo."
                                             required></textarea>
                                     </div>
@@ -727,6 +731,9 @@
                                     </div>
 
                                     <button type="submit" class="nav-link navbar-toggle">
+                                        <span class="material-symbols-outlined">
+                                            forum
+                                        </span>
                                         <span data-i18n="hablar">
                                             ¡Hablemos!
                                         </span>

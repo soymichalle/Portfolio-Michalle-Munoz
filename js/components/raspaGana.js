@@ -41,18 +41,35 @@ export class ScratchCard {
         // Los eventos van en el overlay, porque el canvas no está en el DOM
 
         // Eventos hover
+
+        // Compu: iniciar pasando el cursor
         this.overlay.addEventListener("pointerenter", (e) => {
             if (e.pointerType === "mouse") {
                 this.iniciarRaspado(e);
             }
         });
 
+        // Cel: iniciar al tocar la tarjeta
+        this.overlay.addEventListener("pointerdown", (e) => {
+            if (e.pointerType !== "mouse") {
+                e.preventDefault();
+                this.iniciarRaspado(e, true);
+            }
+        });
+
+        // Mover el cursor o deslizar el dedo
         this.overlay.addEventListener("pointermove", (e) => {
             if (e.pointerType === "mouse") {
                 this.raspar(e);
             }
         });
 
+        // Cancelar si se interrumpe el gesto
+        this.overlay.addEventListener("pointercancel", () => {
+            this.finalizarRaspado();
+        });
+
+        // Cpmptu: terminar al salir con el cursor
         this.overlay.addEventListener("pointerleave", () => {
             this.finalizarRaspado();
         });
@@ -97,9 +114,13 @@ export class ScratchCard {
 
     }
 
-    iniciarRaspado(e) {
+    iniciarRaspado(e, capturar = false) {
 
-        this.overlay.setPointerCapture(e.pointerId);
+        // Capturar el movimiento del dedo durante el raspado
+        if (capturar && this.overlay.setPointerCapture) {
+            this.overlay.setPointerCapture(e.pointerId);
+        }
+
         this.raspando = true;
         this.ultimoPunto = null;
         this.raspar(e);
@@ -107,7 +128,7 @@ export class ScratchCard {
     }
 
     raspar(e) {
-        
+
         if (!this.raspando) return;
 
         const rect = this.overlay.getBoundingClientRect();

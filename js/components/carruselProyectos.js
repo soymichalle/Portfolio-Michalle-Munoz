@@ -21,6 +21,10 @@ export class CarruselProyectos {
         this.btnNext = document.querySelector("#proyecto-next");
 
         this.inicializar();
+        
+        document.addEventListener("idiomaCambiado", () => {
+            this.actualizarIdioma();
+        });
     }
 
     // Inicializar componente
@@ -154,7 +158,3 @@ export class CarruselProyectos {
     }
 
 }
-
-document.addEventListener("idiomaCambiado", () => {
-    this.actualizarIdioma();
-});

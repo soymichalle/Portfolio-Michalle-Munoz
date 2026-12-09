@@ -269,21 +269,21 @@ main .navbar-toggle {
 
 #inicio .rounded-circle {
     display: block;
-    
+
     width: min(100%, 20rem);
     aspect-ratio: 1 / 1;
     height: auto;
-    
+
     margin-inline: auto;
-    
+
     object-fit: cover;
     border: 3px solid var(--blanco);
-    
+
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-    
+
     transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 #inicio .col-md-4 {
@@ -297,7 +297,7 @@ main .navbar-toggle {
     min-width: 0;
 }
 
-#inicio .row > * {
+#inicio .row>* {
     min-width: 0;
 }
 
@@ -305,7 +305,7 @@ main .navbar-toggle {
     overflow-wrap: anywhere;
 }
 
-#inicio > .d-flex {
+#inicio>.d-flex {
     flex-wrap: wrap;
     margin: 1rem 0.5rem !important;
     gap: 0.5rem;
@@ -321,6 +321,11 @@ main .navbar-toggle {
     background-color: var(--negro);
     position: relative;
     min-height: 90vh;
+
+    width: 100%;
+    min-height: 90vh;
+    padding-block: clamp(2rem, 6vw, 5rem);
+    padding-inline: clamp(1rem, 5vw, 4rem);
 
     display: flex;
     flex-direction: column;
@@ -341,6 +346,63 @@ main .navbar-toggle {
     inset: 0;
     background-color: rgba(41, 45, 53, 0.93);
     z-index: -1;
+}
+
+.proyectos-contenedor {
+    width: 100%;
+    max-width: 110rem;
+    margin-inline: auto;
+    padding-inline: clamp(0.75rem, 4vw, 3rem);
+    padding-block: clamp(1rem, 3vw, 2rem);
+    box-sizing: border-box;
+}
+
+.proyectos-contenedor .hero-content {
+    width: 100%;
+    min-width: 0;
+}
+
+#proyectos>.proyectos-contenedor .row:first-child {
+    align-items: center;
+    row-gap: 0.75rem;
+}
+
+#proyectos .navbar-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#proyectos .navbar-brand img {
+    display: block;
+    width: clamp(3.5rem, 8vw, 6rem);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.proyectos-layout {
+    align-items: center;
+    row-gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(1rem, 3vw, 3rem) 0;
+}
+
+.proyectos-layout>div {
+    min-width: 0;
+}
+
+.hero-info {
+    width: 100%;
+    max-width: 38rem;
+    min-width: 0;
+    margin-inline: auto;
+}
+
+.hero-info .navbar-toggle {
+    width: fit-content;
+    max-width: 100%;
+    flex-wrap: wrap;
+    text-align: center;
 }
 
 #contacto {
@@ -556,11 +618,189 @@ main .navbar-toggle {
     color: var(--rojo-suave);
 }
 
+/* * SOBRE MI */
 #sobremi {
+    width: 100%;
+    min-height: 90vh;
     background-image: url("../src/img-2.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    padding-block: clamp(2rem, 6vw, 5rem);
+    padding-inline: clamp(1rem, 5vw, 4rem);
+}
+
+.sobremi-contenedor {
+    width: 100%;
+    max-width: 110rem;
+    margin-inline: auto;
+}
+
+.sobremi-header {
+    margin: 0;
+    row-gap: 0.75rem;
+}
+
+.sobremi-header>* {
+    min-width: 0;
+}
+
+.sobremi-header .navbar-brand {
+    justify-content: flex-end;
+    width: 100%;
+    margin: 0;
+}
+
+.sobremi-header .navbar-brand img {
+    display: block;
+    width: clamp(2.5rem, 6vw, 5rem);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.sobremi-layout {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding-block: clamp(2rem, 7vw, 5rem);
+}
+
+.sobremi-layout>* {
+    min-width: 0;
+}
+
+.sobremi-profesion {
+    display: block;
+
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.sobremi-descripcion {
+    max-width: 48rem;
+    margin-bottom: 0;
+
+    font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+    line-height: 1.8;
+
+    text-align: justify;
+    overflow-wrap: anywhere;
+}
+
+
+/* * SOBRE MÍ - HABILIDADES * */
+#habilidades {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    padding: clamp(1rem, 4vw, 3rem);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#habilidades .bga-14__mesh,
+#habilidades .bga-14__grain {
+    pointer-events: none;
+}
+
+.habilidades-header {
+    margin: 0;
+    row-gap: 0.75rem;
+}
+
+.habilidades-header>* {
+    min-width: 0;
+}
+
+.habilidades-header .navbar-brand {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin: 0;
+}
+
+.habilidades-header .navbar-brand img {
+    width: clamp(2.5rem, 6vw, 5rem);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.habilidades-contenedor {
+    width: 100%;
+    padding: clamp(1rem, 4vw, 3rem) 0;
+}
+
+.habilidades-layout {
+    align-items: flex-start;
+    row-gap: clamp(2rem, 5vw, 4rem);
+    margin: 0;
+}
+
+.habilidades-columna {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.habilidades-columna span,
+.habilidades-columna li {
+    font-size: clamp(0.9rem, 1.3vw, 1rem);
+    line-height: 1.75;
+}
+
+.habilidades-columna ul {
+    padding-left: 1.25rem;
+    margin-top: 0.75rem;
+}
+
+.habilidades-columna li {
+    margin-bottom: 0.4rem;
+    overflow-wrap: anywhere;
+}
+
+.ul {
+    font-family: var(--fuente-textos);
+}
+
+.habilidades-columna .navbar-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 0.75rem clamp(0.5rem, 2vw, 1rem);
+
+    font-size: clamp(0.7rem, 1.2vw, 0.9rem);
+    text-align: center;
+
+    overflow-wrap: anywhere;
+}
+
+.habilidades-columna .navbar-toggle span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.habilidades-columna .navbar-toggle .material-symbols-outlined {
+    flex: 0 0 auto;
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.habilidades-columna a[href^="mailto:"] {
+    margin-top: 0.75rem;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 /* CAMPOS DEL FORMULARIO */
@@ -895,9 +1135,10 @@ main .navbar-toggle {
 .bga-14__stage {
     position: relative;
     z-index: 1;
-
-    min-height: 100vh;
-    min-height: 100svh;
+    width: 100%;
+    max-width: 110rem;
+    min-height: 0;
+    margin-inline: auto;
 }
 
 /* CONTENEDOR DE REFERENCIAS */
@@ -908,7 +1149,6 @@ main .navbar-toggle {
     gap: 1rem;
     width: 100%;
 }
-
 
 /* TARJETAS */
 

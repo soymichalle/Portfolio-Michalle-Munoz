@@ -18,7 +18,7 @@ const traducciones = {
         // * PRESENTACIÓN
         portafolio: "Portafolio - 2026",
         profesion: "Ingeniera de sistemas",
-        instruccionRaspar: "Pasa el cursor sobre la tarjeta para descubrir su contenido",
+        instruccionRaspar: "Desliza el dedo o pasa el cursor para descubrir el contenido",
 
         // * PROYECTOS
         misProyectos: "MIS PROYECTOS",
@@ -112,7 +112,7 @@ const traducciones = {
         // * PRESENTACIÓN
         portafolio: "Portfolio - 2026",
         profesion: "Systems Engineer",
-        instruccionRaspar: "Hover over the card to discover its content",
+        instruccionRaspar: "Swipe or hover over the card to reveal its content",
 
         // * PROYECTOS
         misProyectos: "MY PROJECTS",
@@ -204,6 +204,7 @@ function aplicarIdioma(idioma) {
     if (!traducciones[idioma]) return;
 
     idiomaActual = idioma;
+    window.idiomaActual = idioma;
 
     // Guardar preferencia
     localStorage.setItem(CLAVE_IDIOMA, idioma);
@@ -221,6 +222,10 @@ function aplicarIdioma(idioma) {
 
         if (traduccion !== undefined) {
             elemento.textContent = traduccion;
+        } else {
+            console.warn(
+                `Traducción faltante: "${clave}" para el idioma "${idioma}"`
+            );
         }
 
     });
